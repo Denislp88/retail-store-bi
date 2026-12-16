@@ -3,13 +3,6 @@
 **Операционная аналитика сети магазинов — в одном HTML-файле.**
 *Serverless BI dashboard for retail store networks. Works offline with CSV, no backend required. Pure HTML/JS analytics.*
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Open-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white)](https://denislp88.github.io/retail-store-bi/)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![Vanilla JS](https://img.shields.io/badge/Vanilla_JS-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Dependencies](https://img.shields.io/badge/Dependencies-0-8250df?style=for-the-badge)
-![Offline](https://img.shields.io/badge/Works-Offline-1f883d?style=for-the-badge)
-![Privacy](https://img.shields.io/badge/Data-Stays_Local-0969da?style=for-the-badge)
-
 Выручка, трафик, воронка «посетитель → консультация → заказ», профиль недели и **автоматический аудит качества данных**. Один HTML-файл + CSV-таблица. Без сервера, без базы данных, без библиотек: все расчёты выполняются в браузере, данные никуда не отправляются.
 
 ![Главный экран: KPI сети, вкладки магазинов, кнопка «Загрузить данные…»](assets/dashboard-overview.png)
@@ -202,4 +195,4 @@ retail-store-bi/
 
 ---
 
-**Автор:** [Denislp88](https://github.com/Denislp88) · [Живое демо](https://denislp88.github.io/retail-store-bi/)
+**Автор:** [Denislp88](https://github.com/Denislp88) 
